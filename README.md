@@ -10,7 +10,7 @@ A buildless GitHub Pages portfolio focused on healthcare automation, agents, and
 - `projects.html`: six selected projects in three sections: automation and evidence, research and retrieval, and applied analytics.
 - `research.html`: publications, filters, citation export, interests, and research news.
 - `experience.html`: professional outcomes, employment, education, and résumé download.
-- `peer-review.html`: conference and journal service, with track-specific roles.
+- `peer-review.html`: Service page covering awards judging, research mentoring, and conference and journal review, with track-specific roles.
 - `contact.html`: contact form, direct email fallback, and professional profile links.
 - `sitemap.xml`: canonical public page URLs.
 - `thanks.html`: return page after a contact-form submission.
@@ -133,3 +133,12 @@ Existing ISCAS and JMIR counts retain their November 11 verification date. No ma
 ## AAAI-27 mentor update — November 20, 2026
 
 The consortium chairs’ mentor introduction and the owner’s acceptance reply confirm the AAAI-27 Undergraduate Consortium mentoring appointment. Added Mentor alongside the existing Program Committee Member & Reviewer title in `peer-review.html#aaai-2027`, with a short description of proposal and presentation support. This is consortium service, not main-conference reviewing; no completed mentoring outcome or review count is inferred. Do not publish the mentee’s identity, contact details, proposal, or private correspondence.
+
+
+## December 6, 2026 service refresh
+
+The Service page now leads with 2027 IMPACT Awards judging and AAAI-27 Undergraduate Consortium mentoring. The homepage and Experience page surface those roles alongside ACM SIGCSE TS 2027 Student Research Competition reviewing and ACM FAccT 2027. Existing `peer-review.html` URLs and anchors remain available; shared navigation now reads “Service.”
+
+Current counts supersede historical values above: **ISCAS 2027: 11 completed reviews; JMIR: 8 completed reviews across 6 journals; PLOS Digital Health: 2 completed reviews.** The JMIR breakdown is Journal of Medical Internet Research (3), Formative Research (1), Research Protocols (1), AI (1), Medical Informatics (1), and Perioperative Medicine (1). Counts were checked against official completion acknowledgments on December 6, with duplicate submission acknowledgments counted once.
+
+The awards year is the **2027 edition**, with appointment in November 2026. Assignment notifications confirm judging activity but do not establish a completed-assessment count. The November 20 mentoring introduction and acceptance confirm the AAAI consortium role. Preserve track specificity and distinguish appointments from completed reviews. No professor title, main-conference AAAI reviewing, award win, completed mentoring outcome, or immigration qualification is implied. Do not publish private correspondence, mentee identities, manuscript details, submission identifiers, or access links.

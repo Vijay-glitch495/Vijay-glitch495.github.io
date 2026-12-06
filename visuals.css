@@ -74,3 +74,18 @@ body.motion-paused *,body.motion-paused *:before,body.motion-paused *:after{anim
 
 /* Group journal-level counts under their publisher without double-counting. */
 .jmir-service{scroll-margin-top:115px}.jmir-service h4{font:28px/1.25 var(--serif);letter-spacing:-.02em}.jmir-summary{font-size:13px;color:var(--muted);margin-top:10px}.jmir-journals{margin:24px 0 0}.jmir-journals>div{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:20px;padding:18px 0;border-top:1px solid var(--line)}.jmir-journals dt{font-size:15px;line-height:1.5;font-weight:500}.jmir-journals dd{margin:0;min-width:82px;padding:6px 10px;border-radius:6px;background:var(--paper);color:var(--accent);text-align:center;font-size:16px;font-weight:600;white-space:nowrap}.jmir-journals dd span{font-size:11px;font-weight:400}.jmir-journals>div:last-child{padding-bottom:0}@media(max-width:400px){.jmir-journals>div{gap:12px}.jmir-journals dt{font-size:14px}.jmir-journals dd{min-width:72px;padding-inline:8px}}
+
+
+/* Service update: readable role details and prominent judging / mentoring. */
+.service-page .review-columns + .review-columns{margin-top:30px}
+.service-page .review{padding-right:0}
+.service-page .review>span{position:static;display:block;font-size:.875rem;margin-bottom:10px;color:var(--accent)}
+.service-page .review-category{font-size:.875rem}
+.service-page .review p,.service-page .jmir-summary{font-size:1rem}
+.service-page .review small{font-size:.875rem;line-height:1.7}
+.service-page .service-note{font-size:.875rem;line-height:1.7}
+.service-page .jmir-journals dd span{font-size:.875rem}
+.service-page .review small a{text-decoration:underline;text-underline-offset:3px}
+.service-highlights>div{height:100%;border-top:3px solid var(--accent)}
+.hero-service{font-size:.9375rem;gap:8px}
+.hero-service>span{font-size:.875rem;letter-spacing:.07em}

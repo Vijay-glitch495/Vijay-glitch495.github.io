@@ -1,10 +1,10 @@
 # Vijay Bommireddy — professional bio
 
-Vijay Bommireddy is a Business Intelligence Analyst at Lifeline of Ohio and an independent researcher exploring automation, agents, and language models for healthcare workflows. He received two conference poster acceptances and presented both at DeepMath 2026 on finite-horizon Hankel profiles and weight-sharing order in linear networks. His academic service includes reviewing for ACM FAccT 2027, the Tenth Annual ACM Conference on Fairness, Accountability, and Transparency.
+Vijay Bommireddy is a Business Intelligence Analyst at Lifeline of Ohio and an independent researcher exploring automation, agents, and language models for healthcare workflows. He received two conference poster acceptances and presented both at DeepMath 2026 on finite-horizon Hankel profiles and weight-sharing order in linear networks. His academic and professional service includes judging the 2027 IMPACT Awards; mentoring and program-committee reviewing for the AAAI-27 Undergraduate Consortium; and reviewing for the ACM SIGCSE TS 2027 Student Research Competition and ACM FAccT 2027.
 
 ## Short service line
 
-Reviewer, ACM FAccT 2027 (review completed); PLOS Digital Health peer reviewer; IMPACT Awards judge.
+Judge, 2027 IMPACT Awards; Mentor and Program Committee Member & Reviewer, AAAI-27 Undergraduate Consortium; Program Committee Member & Reviewer, ACM SIGCSE TS 2027 (including Student Research Competition); Reviewer, ACM FAccT 2027 (review completed).
 
 ## Profile maintenance
 
@@ -51,3 +51,17 @@ Keep private manuscript details, assignment links, and account credentials off t
 ## AAAI-27 Undergraduate Consortium mentoring
 
 Mentor, Program Committee Member & Reviewer — AAAI-27 Undergraduate Consortium. The mentoring appointment was confirmed by the consortium chairs’ introduction and Vijay’s acceptance reply on November 20, 2026. The role supports research proposal development and preparation of oral and poster presentations. Keep mentoring distinct from main-conference paper reviewing and do not imply completed mentoring outcomes.
+
+
+## Current service record — December 6, 2026
+
+This update supersedes the historical counts and pending-completion labels above.
+
+- **2027 IMPACT Awards:** Judge, Simpler Media Group. Appointed November 17, 2026; assigned submissions on November 30. The displayed year identifies the awards edition. No completed judging count is claimed.
+- **AAAI-27 Undergraduate Consortium:** Mentor, Program Committee Member & Reviewer. Mentoring appointment accepted November 20, 2026; proposal and oral/poster presentation support. The role is specific to the Undergraduate Consortium.
+- **ACM SIGCSE TS 2027:** Program Committee Member & Reviewer; ACM Student Research Competition reviewing. Retain the initial-reviews-submitted status without inferring a review count.
+- **IEEE ISCAS 2027:** 11 completed reviews, deduplicated from 12 official acknowledgment messages.
+- **JMIR:** 8 completed reviews across 6 journals: Journal of Medical Internet Research (3), JMIR Formative Research (1), JMIR Research Protocols (1), JMIR AI (1), JMIR Medical Informatics (1), and JMIR Perioperative Medicine (1).
+- **PLOS Digital Health:** 2 completed reviews, confirmed by November 20 and December 5 editorial acknowledgments.
+
+Publish only role descriptions and aggregate counts. Keep mentee details, manuscripts, submission identifiers, private links, and email contents private. Reviewer-pool registration alone is not completed reviewing service.
