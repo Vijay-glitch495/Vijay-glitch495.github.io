@@ -132,7 +132,7 @@ Existing ISCAS and JMIR counts retain their November 11 verification date. No ma
 
 ## AAAI-27 mentor update — November 20, 2026
 
-The consortium chairs’ mentor introduction and the owner’s acceptance reply confirm the AAAI-27 Undergraduate Consortium mentoring appointment. Added Mentor alongside the existing Program Committee Member & Reviewer title in `peer-review.html#aaai-2027`, with a short description of proposal and presentation support. This is consortium service, not main-conference reviewing; no completed mentoring outcome or review count is inferred. Do not publish the mentee’s identity, contact details, proposal, or private correspondence.
+The consortium chairs’ mentor introduction and the owner’s acceptance reply confirm the AAAI-27 Undergraduate Consortium mentoring appointment. Added Mentor alongside the existing Program Committee Member & Reviewer title in `peer-review.html#aaai-2027`, with a short description of proposal and presentation support. This is consortium service, not main-conference reviewing; no completed mentoring outcome or review count is inferred. The December 6 owner request below authorizes the mentee's name; continue to keep contact details, proposals, and private correspondence off the site.
 
 
 ## December 6, 2026 service refresh
@@ -141,4 +141,15 @@ The Service page now leads with 2027 IMPACT Awards judging and AAAI-27 Undergrad
 
 Current counts supersede historical values above: **ISCAS 2027: 11 completed reviews; JMIR: 8 completed reviews across 6 journals; PLOS Digital Health: 2 completed reviews.** The JMIR breakdown is Journal of Medical Internet Research (3), Formative Research (1), Research Protocols (1), AI (1), Medical Informatics (1), and Perioperative Medicine (1). Counts were checked against official completion acknowledgments on December 6, with duplicate submission acknowledgments counted once.
 
-The awards year is the **2027 edition**, with appointment in November 2026. Assignment notifications confirm judging activity but do not establish a completed-assessment count. The November 20 mentoring introduction and acceptance confirm the AAAI consortium role. Preserve track specificity and distinguish appointments from completed reviews. No professor title, main-conference AAAI reviewing, award win, completed mentoring outcome, or immigration qualification is implied. Do not publish private correspondence, mentee identities, manuscript details, submission identifiers, or access links.
+The awards year is the **2027 edition**, with appointment in November 2026. Assignment notifications confirm judging activity but do not establish a completed-assessment count. The November 20 mentoring introduction and acceptance confirm the AAAI consortium role. Preserve track specificity and distinguish appointments from completed reviews. No professor title, main-conference AAAI reviewing, award win, completed mentoring outcome, or immigration qualification is implied. Do not publish private correspondence, manuscript details, submission identifiers, or access links. The named-mentoring update below records the owner's authorization to list the assigned mentee.
+
+## AAAI-27 named mentoring and consolidated service
+
+The owner requested the professor's and mentee's names on December 6, 2026. The AAAI entry now names Tianming Sha (Stony Brook University), with a link to the student's public profile, and Prof. Jason M. Grant (Villanova University), identified specifically as a consortium co-chair who introduced the mentor–mentee match. No academic-advisor relationship, institutional affiliation for Vijay, or completed mentoring outcome is implied. The earlier blanket exclusion of mentee names is superseded only for this authorized name and public affiliation.
+
+Mentoring and application reviewing remain distinct responsibilities in a single AAAI-27 Undergraduate Consortium entry. Both existing anchors, `#aaai-mentor-2027` and `#aaai-2027`, resolve to that entry. The Experience page uses the same attributions.
+
+Public references:
+- https://aaai.org/conference/aaai/aaai-27/undergraduate-consortium-call-for-participation/
+- https://shatianming5.github.io/
+- https://jmgphd.com/

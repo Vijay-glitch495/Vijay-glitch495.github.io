@@ -64,4 +64,10 @@ This update supersedes the historical counts and pending-completion labels above
 - **JMIR:** 8 completed reviews across 6 journals: Journal of Medical Internet Research (3), JMIR Formative Research (1), JMIR Research Protocols (1), JMIR AI (1), JMIR Medical Informatics (1), and JMIR Perioperative Medicine (1).
 - **PLOS Digital Health:** 2 completed reviews, confirmed by November 20 and December 5 editorial acknowledgments.
 
-Publish only role descriptions and aggregate counts. Keep mentee details, manuscripts, submission identifiers, private links, and email contents private. Reviewer-pool registration alone is not completed reviewing service.
+Publish only role descriptions and aggregate counts. The owner has authorized naming Tianming Sha and consortium co-chair Prof. Jason M. Grant. Keep other mentee details, manuscripts, submission identifiers, private links, and email contents private. Reviewer-pool registration alone is not completed reviewing service.
+
+## Named AAAI-27 consortium service — December 6, 2026
+
+At the owner's request, the service listing names **Tianming Sha (Stony Brook University)** as the assigned mentee and **Prof. Jason M. Grant (Villanova University)** as a consortium co-chair who made the mentor–mentee introduction. The mentoring relationship is documented by the November 20 introduction and acceptance, while public profiles verify affiliations. Grant is not described as Vijay's academic advisor or research supervisor.
+
+Mentoring and application reviewing are distinct duties within the same Undergraduate Consortium program. They appear together in one entry titled **Mentor · Program Committee Member & Reviewer**. Use present-tense mentoring wording while the appointment is ongoing.
